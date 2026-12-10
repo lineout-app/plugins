@@ -6,9 +6,9 @@ allowed-tools: mcp__plugin_lineout_lineout__list_workspace mcp__plugin_lineout_l
 
 # Lineout diagrams
 
-Lineout is an AWS-native, collaborative editor for cloud architecture diagrams, organized as team → project → diagram → pages. Two tools are involved:
+Lineout is a collaborative editor for cloud architecture diagrams (AWS, Google Cloud, Azure and generic icons) and UML diagrams, organized as team → project → diagram → pages. Two tools are involved:
 
-- **The `lineout` MCP server** reads and writes diagrams in Lineout. If its tools are missing or return an authorization error, tell the user to run `/mcp` and authenticate the `lineout` server. If a tool result has a `notice`, for example that this plugin is out of date, pass it on to the user once.
+- **The `lineout` MCP server** reads and writes diagrams in Lineout. If its tools are missing or return an authorization error, tell the user to sign in to the `lineout` server in their agent's MCP settings (in Claude Code, run `/mcp` and authenticate it). If a tool result has a `notice`, for example that this plugin is out of date, pass it on to the user once.
 - **The `lineout` command line tool** renders diagram JSON to SVG, PNG or JPG locally, with the same drawing code as the editor. Use it to check layouts by eye and to produce image files. See [rendering.md](rendering.md).
 
 Without the MCP server you can still produce diagram JSON files and images with the CLI, following steps 2–4 and "Image files" below. For anything stored in Lineout you need the server.

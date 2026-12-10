@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lineout",
+  "version": "0.10.0",
+  "description": "Draw and edit cloud architecture diagrams in Lineout: the Lineout MCP server plus a skill for laying out diagrams from descriptions or infrastructure code.",
+  "author": { "name": "lineout-app" },
+  "homepage": "https://lineout.app",
+  "repository": "https://github.com/lineout-app/plugins",
+  "license": "MIT",
+  "keywords": ["diagrams", "architecture", "aws", "mcp"]
+}

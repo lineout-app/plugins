@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "lineout": {
+      "type": "streamable-http",
+      "url": "https://dashboard.lineout.app/api/mcp",
+      "headers": {
+        "X-Lineout-Agent-Plugin": "0.10.0"
+      }
+    }
+  }
+}
