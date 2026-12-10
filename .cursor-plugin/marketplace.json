@@ -1,0 +1,12 @@
+{
+  "name": "lineout",
+  "owner": { "name": "lineout-app" },
+  "metadata": { "description": "Lineout plugins for drawing cloud architecture diagrams" },
+  "plugins": [
+    {
+      "name": "lineout",
+      "source": "plugins/lineout",
+      "description": "Lineout MCP server and a skill for drawing architecture diagrams"
+    }
+  ]
+}
